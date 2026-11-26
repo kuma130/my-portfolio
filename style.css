@@ -1,0 +1,315 @@
+/* 全体 */
+body {
+  background-color: aliceblue;
+}
+
+/* プロフィール */
+.profile {
+  background-color: cadetblue;
+  height: 45px;
+  font-weight: bold;
+  font-size: 25px;
+  color: #fff700;
+  text-align: center;
+  margin: 0px 5px 10px;
+  padding: 5px 10px 0px;
+  border-radius: 10px;
+}
+
+/* 愛犬写真 */
+.aiken {
+  width: 450px;
+  height: 450px;
+  border-radius: 20px;
+  margin: 0px 20px 0px 20px;
+}
+
+/* 自己紹介 */
+.self-introduction {
+  display: flex;
+}
+
+.name {
+  margin: 20px 0px;
+  text-align: center;
+  width: 110px;
+  border-bottom: 2px solid cadetblue;
+  color: cadetblue;
+}
+
+.about {
+  margin: 0px;
+}
+
+.comment {
+  font-size: larger;
+  font-weight: bolder;
+  border-bottom: 2px solid cadetblue;
+  color: cadetblue;
+  text-align: center;
+  margin: 0px;
+  width: 80px;
+}
+
+.hobby {
+  font-size: larger;
+  font-weight: bolder;
+  border-bottom: 2px solid cadetblue;
+  color: cadetblue;
+  text-align: center;
+  margin: 0px;
+  width: 80px;
+}
+
+/* スマホ表示 */
+@media (max-width:768px) {
+  .self-introduction {
+    flex-direction: column;
+  }
+  .aiken {
+    max-width: 100%;
+    max-height: 100%;
+    margin: 0px;
+  }
+}
+
+/* スキル */
+.skills {
+  background-color: cadetblue;
+  height: 45px;
+  font-weight: bold;
+  font-size: 25px;
+  color: #fff700;
+  text-align: center;
+  margin: 15px 5px 10px;
+  padding: 5px 10px 0px;
+  border-radius: 10px;
+}
+
+.have-skills {
+  font-size: larger;
+  font-weight: bolder;
+  border-bottom: 2px solid cadetblue;
+  color: cadetblue;
+  text-align: center;
+  margin: 0px 20px;
+  width: 100px; 
+}
+
+.goal-skills {
+  font-size: larger;
+  font-weight: bolder;
+  border-bottom: 2px solid cadetblue;
+  color: cadetblue;
+  text-align: center;
+  margin: 0px 20px;
+  width: 160px;
+}
+
+/* 活動内容 */
+.works {
+  background-color: cadetblue;
+  height: 45px;
+  font-weight: bold;
+  font-size: 25px;
+  color: #fff700;
+  text-align: center;
+  margin: 0px 5px 10px;
+  padding: 5px 10px 0px;
+  border-radius: 10px;
+}
+
+.explanation {
+  font-weight: bold;
+  font-size: larger;
+  font-weight: bold;
+  color: cadetblue;
+  margin: 5px 0px 10px;
+}
+
+/* Scratchエリア */
+.photo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 30%;
+  margin-bottom: 20px;
+  margin-left: -30px;
+}
+/* スマホ表示 */
+@media (max-width: 768px) {
+  .photo {
+    flex-direction: column;
+    width: 100%;
+  }
+  .photo > img {
+    align-items: center;
+    max-width: 100%;
+    margin-left: 20px;
+    gap: 15px;
+  }
+}
+
+/* 閏年エリア */
+/* button */
+#anchor {
+  color: #fff;
+  font-weight: bold;
+  background-color: #0078d7;
+  text-align: center;
+  padding: 15px 30px;
+  border-radius: 5px;
+  border-style: none;
+  box-shadow: 5px 5px 0 #bbb;
+  cursor: pointer;
+  margin: 10px 0px;
+}
+#judge {
+  color: #fff;
+  font-weight: bold;
+  background-color: #0078d7;
+  text-align: center;
+  padding: 10px 20px;
+  border-style: none;
+  border-radius: 5px;
+  box-shadow: 3px 3px 0 gray;
+  cursor: pointer; /* カーソルの表記を変える */
+}
+/* buttonにホバーすると影がなくなる */
+#anchor:hover {
+  box-shadow: 0 0 0 #bbb;
+}
+#judge:hover {
+  box-shadow: 0 0 0 gray;
+}
+#close {
+  color: black;
+  text-align: center;
+  border-style: none;
+  border-radius: 5px;
+  background-color: #ffffff;
+  margin-left: -5px;
+  padding: 3px 6px;
+  cursor: pointer;
+}
+/* openボタンが押されたら表示する */
+#leap-year-area.open {
+  display: block;
+}
+/* closeボタンが押されたら消える */
+#leap-year-area.close {
+  display: none;
+}
+
+/* サブウィンドウ */
+#leap-year-area {
+  width: 600px;
+  height: 350px;
+  background-color: #66CFF5;
+  border: 1px solid #ccc;
+  box-shadow: 4px 4px 2px #bbb;
+  border-radius: 6px;
+  float: inline-end;
+}
+
+/* サブウィンドウヘッダー */
+#window-header {
+  padding: 8px 12px;
+  background-color: #0078d7;
+  color: white;
+  font-weight: bold;
+  border-radius: 5px 5px 0 0;
+}
+
+/* 閏年判定組み込みエリア */
+.leap-year-winbody {
+  padding: 0px 12px;
+}
+.leap-year-winbody > h1 {
+  margin: 10px 0px;
+}
+.leap-year-winbody > p {
+  margin-left: 20px;
+  font-weight: normal;
+  font-size: large;
+}
+/* Inputエリア */
+#the-Western-calendar {
+  margin-left: 20px;
+  height: 30px;
+}
+/* 判定結果エリア */
+#result-area {
+  background-color: #fdffff;
+  border-radius: 5px;
+  margin: 30px 20px;
+  font-weight: normal;
+}
+#result-area > h3 {
+  border-bottom: 2px solid #66CFF5;
+}
+#result-area > p, h3 {
+  margin: 10px;
+  padding: 5px;
+}
+/* スマホ表示　*/
+@media (max-width: 768px) {
+  #leap-year-area {
+    width: auto;
+    height: auto;
+    margin-left: -40px;
+    margin-bottom: 10px;
+  }
+  .leap-year-winbody > h1 {
+    font-size: large;
+  }
+  #judge {
+    margin-top: 5px;
+    margin-left: 20px;
+  }
+}
+
+/* olの3番目テキスト */
+.example {
+  margin: 0px 40px;
+}
+.example > p {
+  font-weight: bold;
+  color: cadetblue;
+  font-size: 17px;
+  margin-left: -20px;
+}
+.list {
+  margin: 0px;
+}
+.list > li {
+ margin: 10px 0px;
+}
+
+/* 連絡先 */
+.contact {
+  background-color: cadetblue;
+  height: 45px;
+  font-weight: bold;
+  font-size: 25px;
+  color: #fff700;
+  text-align: center;
+  margin: 40px 5px 10px;
+  padding: 5px 10px 0px;
+  border-radius: 10px;
+}
+
+.mail {
+  margin-left: 40px;
+  font-weight: bold;
+  color: blue;
+  font-size: 20px;
+  font-family: 'Courier New', Courier, monospace;
+  text-decoration: underline blue;
+}
+/* スマホ表示 */
+@media (max-width: 768px) {
+  .mail {
+    margin-left: 20px;
+  }
+}

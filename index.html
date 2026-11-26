@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>kumaのポートフォリオ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h3 class="profile">プロフィール</h3>
+  <section class="self-introduction">
+    <img src="./img/IMG_aiken.jpeg" alt="愛犬" class="aiken">
+    <div class="about">
+      <h1 class="name">kuma</h1>
+      <p>ZEN大学 学生</p>
+      <br>
+      <div class="comment">コメント</div>
+      <p>
+        プログラミングほぼ未経験ですが、続けて作品制作をしていきたいと思っています。
+      </p>
+      <br>
+      <div class="hobby">趣味</div>
+      <p>
+        ゲーム・ピアノ・愛犬を愛でる・ルービックキューブなど
+      </p>
+    </div>
+  </section>
+  
+  <section>
+    <h3 class="skills">スキル</h3>
+    <h3 class="have-skills">所有スキル</h3>
+    <ul>
+      <li>Scratch</li>
+      <li>HTML・Javascript・CSSの基礎</li>
+    </ul>
+    <h3 class="goal-skills">習得したいスキル</h3>
+    <ul>
+      <li>Python</li>
+      <li>Linux</li>
+    </ul>
+  </section>
+
+  <section>
+    <h3 class="works">活動内容</h3>
+    <ol>
+      <li>
+        <p class="explanation">講義で制作したコードを改造、または自分で制作したScratchの一部分</p>
+        <div class="photo">
+          <img src="./img/magic circle.png" alt="Scratchで魔法陣のような模様を描くプログラム" height="325">
+          <img src="./img/ear training game.png" alt="音当てゲーム" height="325">
+          <img src="./img/Bird Sort game.png" alt="鳥類分類ゲーム" height="325">
+        </div>
+      </li>
+      <li>
+        <button id="anchor">閏年判定ツールを開く</button>
+        <div id="leap-year-area">
+          <div id="window-header">
+            <button id="close">✖️</button>
+            閏年判定ツール
+          </div>
+          <div class="leap-year-winbody">
+            <h1>閏年かどうか判断しよう</h1>
+            <p>西暦を半角で入力してください</p>
+            <input type="text" id="the-Western-calendar" inputmode="numeric" size="40" maxlength="5">
+            <span>年</span>
+            <button id="judge">判定する</button>
+            <div id="result-area"></div>
+          </div>
+        </div>
+      </li>
+      <li>
+        <p class="explanation">
+          身内やその友達のIT関連の悩みを解決
+        </p>
+      </li>
+    </ol>
+    <p class="example">例えば、</p>
+    <ul class="list">
+      <li>Wi-Fiの接続</li>
+      <li>Webサイトのログイン</li>
+      <li>ポイントカードの登録</li>
+    </ul>
+    <div class="example">
+      など。
+      <p>
+       ★相談者の何に困っているのか・どこで詰まったかなどを傾聴することを心がけ、サポートを行った。
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h3 class="contact">連絡先</h3>
+    <p class="mail">E-mail：プライバシーの観点からダミー</p>
+  </section>
+  
+  <script src="leapYear.js"></script>
+</body>
+</html>
